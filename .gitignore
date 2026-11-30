@@ -9,3 +9,6 @@
 local.properties
 .gradle/
 **/build/
+
+# Local copy of project skills for Claude Code; canonical files are in .agents/skills.
+.claude/skills/
